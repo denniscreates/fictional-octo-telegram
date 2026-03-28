@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DNG Converter</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Image to JPG / PNG Converter</h1>
+    <p class="subtitle">Upload an image (DNG, JPG, PNG, WEBP, TIFF, etc.) and download it as .jpg or .png.</p>
+
+    <form id="convert-form" class="card">
+      <label class="label" for="file">Image files</label>
+      <div id="dropzone" class="dropzone" tabindex="0">
+        <span>Drag & drop images here, or click to choose</span>
+        <input id="file" name="files" type="file" accept="image/*,.dng,.tif,.tiff,.heic,.heif,.webp" multiple />
+      </div>
+      <div id="file-list" class="file-list"></div>
+
+      <label class="label" for="format">Output format</label>
+      <select id="format" name="format">
+        <option value="jpg">JPG</option>
+        <option value="png">PNG</option>
+      </select>
+
+      <label class="label" for="debug">
+        <input id="debug" name="debug" type="checkbox" />
+        Enable debug details (returns JSON instead of a file)
+      </label>
+
+      <label class="label" for="recover">
+        <input id="recover" name="recover" type="checkbox" />
+        Attempt recovery on corrupted/truncated images
+      </label>
+
+      <button id="submit-btn" type="submit">Convert</button>
+      <p id="status" class="status" aria-live="polite"></p>
+      <pre id="debug-output" style="white-space:pre-wrap; background:#f9fafb; border:1px solid #e5e7eb; padding:8px; border-radius:8px; display:none;"></pre>
+    </form>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

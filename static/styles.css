@@ -1,0 +1,118 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+  color: #1f2937;
+}
+
+.container {
+  width: min(560px, 92vw);
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 1.8rem;
+}
+
+.subtitle {
+  margin: 0 0 20px;
+  color: #4b5563;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 20px;
+  display: grid;
+  gap: 10px;
+}
+
+.dropzone {
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  border: 2px dashed #9ca3af;
+  border-radius: 12px;
+  background: #f9fafb;
+  color: #4b5563;
+  cursor: pointer;
+  user-select: none;
+}
+.dropzone.dragover {
+  background: #eef2ff;
+  border-color: #6366f1;
+  color: #1f2937;
+}
+.dropzone input[type="file"] {
+  opacity: 0;
+  position: absolute;
+  inset: 0;
+  cursor: pointer;
+}
+.file-list {
+  display: grid;
+  gap: 6px;
+  font-size: 0.9rem;
+  color: #374151;
+}
+.file-list .item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.file-list .item .badge {
+  font-size: 0.75rem;
+  background: #e5e7eb;
+  color: #111827;
+  padding: 2px 6px;
+  border-radius: 9999px;
+}
+
+.label {
+  font-weight: 700;
+  margin-top: 4px;
+}
+
+input[type="file"],
+select,
+button {
+  font: inherit;
+}
+
+input[type="file"],
+select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+}
+
+button {
+  margin-top: 12px;
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 14px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+button[disabled] {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.status {
+  min-height: 20px;
+  margin: 4px 0 0;
+  color: #0f766e;
+}
