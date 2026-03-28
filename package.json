@@ -1,0 +1,9 @@
+{
+  "name": "dng-image-converter",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "node dev.js",
+    "start": "node dev.js"
+  }
+}
